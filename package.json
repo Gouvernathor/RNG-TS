@@ -3,6 +3,7 @@
     "version": "1.6.0",
     "description": "A deterministic and reseedable random number generator, resembling (but not with the same API as) Python's Random.",
     "type": "module",
+
     "main": "RNG.js",
     "types": "RNG.d.ts",
     "exports": {
@@ -19,6 +20,7 @@
             }
         }
     },
+
     "files": [
         "dist"
     ],
@@ -26,24 +28,26 @@
         "build": "tsc",
         "test": "echo \"Error: no test specified\" && exit 1"
     },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/Gouvernathor/rng-ts.git"
+
+    "dependencies": {
+        "@gouvernathor/fraction.ts": "^1.1.0"
     },
-    "keywords": [
-        "rng"
-    ],
-    "author": "Gouvernathor",
-    "license": "ISC",
-    "bugs": {
-        "url": "https://github.com/Gouvernathor/rng-ts/issues"
-    },
-    "homepage": "https://github.com/Gouvernathor/rng-ts#readme",
     "devDependencies": {
         "@tsconfig/strictest": "^2.0.8",
         "typescript": "*"
     },
-    "dependencies": {
-        "@gouvernathor/fraction.ts": "^1.1.0"
-    }
+
+    "author": "Gouvernathor",
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Gouvernathor/rng-ts.git"
+    },
+    "homepage": "https://github.com/Gouvernathor/rng-ts#readme",
+    "bugs": {
+        "url": "https://github.com/Gouvernathor/rng-ts/issues"
+    },
+    "keywords": [
+        "rng"
+    ]
 }
