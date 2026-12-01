@@ -14,6 +14,10 @@ export default abstract class AbstractBigIntRNG {
      * which means that the numerator is positive and inferior to the denominator.
      * @param resolution the minimum number of different values
      * having the same probability of being emitted.
+     * In other words, if you call this method an infinite number of times,
+     * always with the same resolution value,
+     * then the number of distinct returned values
+     * will be superior or equal to the resolution value.
      * A minimum value for the maximum value of the denominator.
      * (Fraction need not be emitted in irreducible form.)
      * Must default to the generator's resolution,
